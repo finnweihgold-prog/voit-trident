@@ -1,0 +1,14 @@
+name: VoidTrident
+version: 1.0.0
+main: de.voidtrident.VoidTridentPlugin
+api-version: '26.3'
+description: Void Trident - Riptide ohne Wasser und Regen
+commands:
+  voidtrident:
+    description: Gibt dir den Void Trident
+    usage: /voidtrident [Spieler]
+    permission: voidtrident.give
+permissions:
+  voidtrident.give:
+    description: Erlaubt /voidtrident
+    default: op
